@@ -1,0 +1,4 @@
+package com.readna.auth.dto.request;
+
+public record RegisterRequest(String name, String surname, String email, String password) {
+}
